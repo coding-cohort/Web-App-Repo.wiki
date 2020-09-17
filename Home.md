@@ -31,7 +31,7 @@ The initial responsive web app will be based on the following: https://developer
 The visual web app will need(ultimately) to synchronise data with voice service.
 
 ## Mobile apps
-We will consider either Flutter or the main framework like React but this needs to be agreed prior to work starting.
+We will use Flutter. The app design is based on Bold Health's Zemedy app. If you look at the designs you will see our approach has a lot of similarities. We will use dialogue flow and google actions. It is not complex coding but the toolkits take some time to learn.
 
 ## Other non-technical background reading:
 https://www.futurelearn.com/courses/back-skills-training-programme https://www.ndorms.ox.ac.uk/news/treating-chronic-low-back-pain https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(09)62164-4/fulltext
